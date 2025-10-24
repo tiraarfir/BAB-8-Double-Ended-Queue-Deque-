@@ -1,0 +1,8 @@
+a. Inisialisasi
+Algoritma InisialisasiDeque
+  FRONT ← -1
+  REAR ← -1
+  COUNT ← 0
+  MAX ← ukuran maksimum deque
+  ELE[MAX] ← array untuk menyimpan elemen
+Selesai

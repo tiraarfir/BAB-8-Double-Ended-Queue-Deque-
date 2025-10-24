@@ -1,0 +1,7 @@
+Algoritma DeleteDequeDariKanan
+  Selama COUNT > 0 lakukan
+      item ← DeleteRear()
+      Tampilkan "Record dihapus:", item
+  Jika COUNT = 0
+      Tampilkan "Deque kosong, tidak bisa delete lagi"
+Selesai

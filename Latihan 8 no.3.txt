@@ -1,0 +1,7 @@
+Algoritma IsiDequeDariKanan
+  Selama COUNT < MAX lakukan
+      Masukkan item baru dari kanan (InsertRear(item))
+      Tampilkan "Record ditambahkan:", item
+  Jika COUNT = MAX
+      Tampilkan "Deque penuh, tidak bisa menambah record dari kanan"
+Selesai

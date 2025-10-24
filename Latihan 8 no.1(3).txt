@@ -1,0 +1,12 @@
+. Insert sebuah record dari kiri (Front)
+Algoritma InsertFront(item)
+  Jika COUNT = MAX maka
+      Tampilkan "Deque penuh, tidak bisa insert dari kiri"
+  Lain
+      Jika FRONT = 0 maka
+          FRONT ← MAX-1
+      Lain
+          FRONT ← FRONT - 1
+      ELE[FRONT] ← item
+      COUNT ← COUNT + 1
+Selesai

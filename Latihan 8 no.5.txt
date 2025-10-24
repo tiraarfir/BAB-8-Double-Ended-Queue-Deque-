@@ -1,0 +1,11 @@
+Algoritma IsiDequeDariKanan10Record
+  i ← 1
+  Selama (i ≤ 10) DAN (COUNT < MAX) lakukan
+      Masukkan item baru dari kanan (InsertRear(item))
+Tampilkan "Record ditambahkan:", item
+      i ← i + 1
+  Jika COUNT = MAX sebelum 10 record
+      Tampilkan "Deque penuh, proses pengisian dihentikan"
+Selesai
+
+

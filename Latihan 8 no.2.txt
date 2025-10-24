@@ -1,0 +1,28 @@
+a. Kosong tidak ada isinya
+Ciri: Pointer Front dan Rear berada pada kondisi inisialisasi yang menandakan ketiadaan elemen.
+Seringkali, ini ditunjukkan ketika Front =-1 dan Rear =-1, atau kondisi lain yang ditetapkan, di mana Front lebih besar dari Rear setelah penghapusan elemen terakhir.
+
+b. Penuh kanan, tak bisa diisi dari kanan
+Ciri: Pointer Rear (ujung belakang/kanan) telah mencapai batas maksimum (indeks terakhir) dari array alokasi Deque.
+Rear ==Ukuran Maksimum - 1.
+Operasi insert_right() (penambahan dari kanan) tidak dapat dilakukan (Overflow Kanan).
+Catatan: Deque mungkin masih bisa diisi dari kiri (jika Front belum mencapai batas minimum).
+
+c. Penuh kiri, tidak bisa diisi dari kiri
+Ciri: Pointer Front (ujung depan/kiri) telah mencapai batas minimum (indeks awal) dari array alokasi Deque.
+Front == 0.
+Operasi insert_left() (penambahan dari kiri) tidak dapat dilakukan (Overflow Kiri).
+Catatan: Deque mungkin masih bisa diisi dari kanan (jika Rear belum mencapai batas maksimum).
+
+d. Penuh total, tidak bisa diisi dari kiri maupun dari kanan
+Ciri: Deque tidak bisa diisi dari sisi manapun. Ini terjadi ketika:
+Front == 0 (Penuh kiri), DAN
+Rear == Ukuran Maksimum - 1 (Penuh kanan).
+Ini adalah kondisi Overflow secara umum untuk Deque berbasis array non-circular.
+
+e. Hanya diisi 10 pengantri
+Ciri: Jumlah elemen (pengantri) yang tersimpan dalam Deque adalah 10.
+Jika menggunakan array: Jumlah Elemen $== 10.
+Jumlah elemen dihitung berdasarkan posisi relatif Rear dan Front (=text{Rear} - \text{Front} + 1).
+Kondisi ini tidak menyatakan penuh atau kosong, melainkan hanya menyebutkan jumlah data yang ada di dalamnya.
+

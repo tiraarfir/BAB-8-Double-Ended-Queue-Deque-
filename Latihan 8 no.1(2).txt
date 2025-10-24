@@ -1,0 +1,12 @@
+. Insert sebuah record dari kanan (Rear)
+Algoritma InsertRear(item)
+  Jika COUNT = MAX maka
+      Tampilkan "Deque penuh, tidak bisa insert dari kanan"
+  Lain
+      Jika REAR = MAX-1 maka
+          REAR ← 0   // circular
+      Lain
+          REAR ← REAR + 1
+      ELE[REAR] ← item
+      COUNT ← COUNT + 1
+Selesai

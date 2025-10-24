@@ -1,0 +1,12 @@
+Algoritma DeleteRear
+  Jika COUNT = 0 maka
+      Tampilkan "Deque kosong, tidak bisa delete dari kanan"
+  Lain
+      item ← ELE[REAR]
+      Jika REAR = 0 maka
+          REAR ← MAX-1
+      Lain
+          REAR ← REAR - 1
+      COUNT ← COUNT - 1
+      Kembalikan item
+Selesai

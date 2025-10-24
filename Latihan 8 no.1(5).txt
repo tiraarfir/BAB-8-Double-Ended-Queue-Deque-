@@ -1,0 +1,12 @@
+Algoritma DeleteFront
+  Jika COUNT = 0 maka
+      Tampilkan "Deque kosong, tidak bisa delete dari kiri"
+  Lain
+      item ← ELE[FRONT]
+      Jika FRONT = MAX-1 maka
+          FRONT ← 0
+      Lain
+          FRONT ← FRONT + 1
+      COUNT ← COUNT - 1
+      Kembalikan item
+Selesai
